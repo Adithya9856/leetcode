@@ -3,10 +3,9 @@ class Solution:
         n=len(temp)
         stack=[]
         ans=[0]*n
-        for i in range(n-1,-1,-1):
-            while stack and temp[stack[-1]]<=temp[i]:
-                stack.pop()
-            if stack:
-                ans[i]=stack[-1]-i
+        for i in range(n):
+            while stack and temp[stack[-1]]<temp[i]:
+               prev = stack.pop()
+               ans[prev]=i-prev
             stack.append(i)
         return ans
