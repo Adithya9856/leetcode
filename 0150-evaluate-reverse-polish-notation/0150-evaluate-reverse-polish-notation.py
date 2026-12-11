@@ -1,9 +1,8 @@
 class Solution:
     def evalRPN(self, tokens: list[str]) -> int:
         st=[]
-        op=set("+-*/")
         for t in tokens:
-            if t in op:
+            if t in ["+","-","*","/"]:
                 b=st.pop()
                 a=st.pop()
                 if t=="+":
@@ -16,4 +15,4 @@ class Solution:
                     st.append(int(a/b))
             else:
                 st.append(int(t))
-        return st[-1]
+        return st.pop()
