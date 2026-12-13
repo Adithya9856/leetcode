@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Adithya9856/leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Adithya9856/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adithya9856/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1844-replace-all-digits-with-characters](https://github.com/Adithya9856/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adithya9856/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adithya9856/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
