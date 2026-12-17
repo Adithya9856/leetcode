@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Adithya9856/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Adithya9856/leetcode/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Adithya9856/leetcode/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/Adithya9856/leetcode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Adithya9856/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Adithya9856/leetcode/tree/master/0189-rotate-array) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Adithya9856/leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Adithya9856/leetcode/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Adithya9856/leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0043-multiply-strings](https://github.com/Adithya9856/leetcode/tree/master/0043-multiply-strings) |
 | [0076-minimum-window-substring](https://github.com/Adithya9856/leetcode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Adithya9856/leetcode/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/Adithya9856/leetcode/tree/master/0227-basic-calculator-ii) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Adithya9856/leetcode/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/Adithya9856/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Adithya9856/leetcode/tree/master/0844-backspace-string-compare) |
 ## Range Minimum/Maximum Query
