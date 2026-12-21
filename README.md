@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Adithya9856/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Adithya9856/leetcode/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/Adithya9856/leetcode/tree/master/0227-basic-calculator-ii) |
+| [0258-add-digits](https://github.com/Adithya9856/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Adithya9856/leetcode/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/Adithya9856/leetcode/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Adithya9856/leetcode/tree/master/0507-perfect-number) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Adithya9856/leetcode/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Adithya9856/leetcode/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Adithya9856/leetcode/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/Adithya9856/leetcode/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/Adithya9856/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Adithya9856/leetcode/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adithya9856/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
