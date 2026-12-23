@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/Adithya9856/leetcode/tree/master/1544-make-the-string-great) |
 | [1844-replace-all-digits-with-characters](https://github.com/Adithya9856/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adithya9856/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/Adithya9856/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adithya9856/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adithya9856/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adithya9856/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Adithya9856/leetcode/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Adithya9856/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Adithya9856/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2262-total-appeal-of-a-string](https://github.com/Adithya9856/leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Adithya9856/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Adithya9856/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Adithya9856/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [2262-total-appeal-of-a-string](https://github.com/Adithya9856/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adithya9856/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
