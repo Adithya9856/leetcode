@@ -1,9 +1,10 @@
 class Solution:
     def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
-        result=set()
+        result=[0]*101
         for bulb in bulbs:
-            if bulb in result:
-                result.remove(bulb)
-            else:
-                result.add(bulb)
-        return sorted(result)
+           result[bulb] ^= 1
+        ans=[]
+        for i in range(len(result)):
+            if result[i]==1:
+                ans.append(i)
+        return ans
