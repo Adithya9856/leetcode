@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Adithya9856/leetcode/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1991-find-the-middle-index-in-array](https://github.com/Adithya9856/leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adithya9856/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Adithya9856/leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adithya9856/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adithya9856/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Adithya9856/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [2262-total-appeal-of-a-string](https://github.com/Adithya9856/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adithya9856/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -349,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Adithya9856/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Adithya9856/leetcode/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adithya9856/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
