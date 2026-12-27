@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/Adithya9856/leetcode/tree/master/1201-ugly-number-iii) |
 | [2235-add-two-integers](https://github.com/Adithya9856/leetcode/tree/master/2235-add-two-integers) |
 | [2485-find-the-pivot-integer](https://github.com/Adithya9856/leetcode/tree/master/2485-find-the-pivot-integer) |
+| [3894-traffic-signal-color](https://github.com/Adithya9856/leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adithya9856/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adithya9856/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adithya9856/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Adithya9856/leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Adithya9856/leetcode/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adithya9856/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Adithya9856/leetcode/tree/master/3894-traffic-signal-color) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
