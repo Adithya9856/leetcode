@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/Adithya9856/leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adithya9856/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3842-toggle-light-bulbs](https://github.com/Adithya9856/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Adithya9856/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1314-matrix-block-sum](https://github.com/Adithya9856/leetcode/tree/master/1314-matrix-block-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/Adithya9856/leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2485-find-the-pivot-integer](https://github.com/Adithya9856/leetcode/tree/master/2485-find-the-pivot-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Adithya9856/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
