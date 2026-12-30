@@ -3,10 +3,9 @@ class Solution:
         freq={}
         for char in arr:
             freq[char]=freq.get(char,0)+1
-        li=[]
         for word in freq:
             if freq[word]==1:
-                li.append(word)
-        if len(li)<k:
-            return ""
-        return li[k-1]
+                k-=1
+            if k==0:
+                return word
+        return ""
