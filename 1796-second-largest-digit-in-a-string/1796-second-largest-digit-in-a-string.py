@@ -3,7 +3,7 @@ class Solution:
         largest=-1
         s_largest=-1
         for ch in s:
-            if "0" <= ch <= "9":
+            if ch.isdigit():
                 ch=int(ch)
                 if ch > largest:
                     s_largest=largest
